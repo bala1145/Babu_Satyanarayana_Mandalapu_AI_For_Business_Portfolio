@@ -94,7 +94,7 @@ Worked on SMS message classification using Natural Language Processing technique
 
 The notebooks and supporting materials for my seven course assignments are available in the Google Drive folder below.
 
-**[View My Machine Learning Course Portfolio – Google Drive](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)**
+**[View My Machine Learning Course Portfolio – Google Drive](https://drive.google.com/drive/folders/1GvZenJCXbEmC2IUyE86ZGXNWFgfi4Ftv?usp=sharing)**
 
 ---
 
